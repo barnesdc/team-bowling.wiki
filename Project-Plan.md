@@ -6,7 +6,22 @@
 * Matthew
   * Finish 'Add bowler'
 ## 10/22/2018
+* D'Ante
+* Charles
+* Matthew
 ## 10/29/2018
+* D'Ante
+* Charles
+* Matthew
 ## 11/5/2018
+* D'Ante
+* Charles
+* Matthew
 ## 11/12/2018
+* D'Ante
+* Charles
+* Matthew
 ## 11/19/2018
+* D'Ante
+* Charles
+* Matthew
