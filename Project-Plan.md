@@ -1,10 +1,10 @@
 ## 10/15/2018
 * D'Ante
-* * Sqllite linked and setup
+  * convert no-sql database to SQLite
 * Charles
-** updating the U/I
+  * updating the U/I
 * Matthew
-** Finish 'Add bowler'
+  * Finish 'Add bowler'
 ## 10/22/2018
 ## 10/29/2018
 ## 11/5/2018
