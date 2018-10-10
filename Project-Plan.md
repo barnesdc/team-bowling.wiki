@@ -1,3 +1,27 @@
+## 9/03/2018
+* D'Ante
+* Charles
+* Matthew
+## 9/10/2018
+* D'Ante
+* Charles
+* Matthew
+## 9/17/2018
+* D'Ante
+* Charles
+* Matthew
+## 9/24/2018
+* D'Ante
+* Charles
+* Matthew
+## 10/01/2018
+* D'Ante
+* Charles
+* Matthew
+## 10/08/2018
+* D'Ante
+* Charles
+* Matthew
 ## 10/15/2018
 * D'Ante
   * convert no-sql database to SQLite
