@@ -1,7 +1,10 @@
 ## 10/15/2018
 * D'Ante
+* * Sqllite linked and setup
 * Charles
+** updating the U/I
 * Matthew
+**
 ## 10/22/2018
 ## 10/29/2018
 ## 11/5/2018
