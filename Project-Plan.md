@@ -4,7 +4,7 @@
 * Charles
 ** updating the U/I
 * Matthew
-**
+** Finish 'Add bowler'
 ## 10/22/2018
 ## 10/29/2018
 ## 11/5/2018
