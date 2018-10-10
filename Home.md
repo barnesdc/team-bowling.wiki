@@ -7,7 +7,7 @@ The user of this application will either be the Bowling Coordinator or the bowle
 At the end of each match, the goal is for the Bowling Coordinator to be able to quickly determine what team the won the match and start a new match with new teams.
 
 [[Technologies]]
-*Quick list of technologies used include:
+* Quick list of technologies used include:
 IonicFramework, NodeJS, Firebase
 
 [[Learning-Resources]]
