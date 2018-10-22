@@ -44,7 +44,7 @@ Currently teams are written on paper or entered into an excel spreadsheet. After
 ### Overview
 The bowling app will be available on Android and iPhone. It will be connected to a database to allow user login and store information about the games created by the user and information about the bowlers created by the user.
 The app will open to a login page. The login credentials are then verified on the database. If a match is made, then the user will be brought to the bowler’s page where they can choose from a list of all bowlers created by the user. The user will select which bowlers are present that day and will then choose to generate teams from the present bowlers selected. The user may also add new bowlers to the list through an 'add bowler' button.
-After the user generates teams, the app will automatically create teams that are the most equally balanced (i.e. Only one max handicap player per team) along with an area to enter scores for each individual. After the game, the individuals will tell the user the score to enter for each individual. After all scores have been entered, the user will submit the game scores and the app will return the winning team for that game.
+After the user generates teams, the app will automatically create teams that are the most equally balanced (i.e. Only one max handicap player per team) along with an area to enter scores for each individual. After the game, the individuals will tell the user the score to enter for each individual. After all scores have been entered, the user will submit the game scores and the app will return the winning team for that game. (need some notification to the user that handicap pins will be calculated after game is submitted.)
 ## Functional Requirements (“shall lists”)
 The app shall be available on Android and iPhone
 The app shall require authentication for user access
@@ -55,6 +55,7 @@ The app shall return team with best score for each game
 ## Functional Requirements (“may lists”)
 The app may allow bowlers to enter their own score and update score on the admin app
 The app may be functional offline as well as online
+The app may support generation of teams of two or three
 Nonfunctional Requirements
 ## Usability
 As long as the user has an Android or iPhone phone, they should be able to download and access the app. We want to create an app that is as straightforward as possible for accessibility to someone who has no experience using mobile apps.
